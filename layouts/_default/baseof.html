@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{ site.LanguageCode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  <style>
+    body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; font: 18px/1.6 Georgia, serif; color: #1a1a1a; background: #fff; }
+    nav a { margin-right: 1rem; }
+    img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <nav><a href="{{ "/" | relURL }}">{{ site.Title }}</a><a href="{{ "/posts/" | relURL }}">Posts</a><a href="{{ "/projects/" | relURL }}">Projects</a></nav>
+  <main>{{ block "main" . }}{{ end }}</main>
+</body>
+</html>

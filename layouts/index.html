@@ -1,0 +1,9 @@
+{{ define "main" }}
+<h1>{{ site.Title }}</h1>
+{{ .Content }}
+<ul>
+  {{ range (where site.RegularPages "Section" "in" (slice "posts" "projects")).ByDate.Reverse }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small>{{ .Section }} · {{ .Date.Format "2006-01-02" }}</small></li>
+  {{ end }}
+</ul>
+{{ end }}

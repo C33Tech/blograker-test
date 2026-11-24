@@ -1,0 +1,10 @@
+baseURL = "https://example.org/"
+languageCode = "en-us"
+title = "Blograker Publish Test"
+
+# Scratch site for exercising Blograker's publish flow. Never deployed.
+[params]
+  description = "Throwaway Hugo site that Blograker publishes to during testing."
+
+[markup.goldmark.renderer]
+  unsafe = false
