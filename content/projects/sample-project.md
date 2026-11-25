@@ -5,4 +5,7 @@ draft: false
 summary: "A second section, so the app has more than one to pick from."
 ---
 
-Placeholder project page.
+Placeholder project page that has been edited by *Blograker*.
+
+![](/images/sample-project/001.jpg)
+
